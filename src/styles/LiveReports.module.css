@@ -79,21 +79,41 @@
 
 @media (max-width: 700px) {
   .page {
-    padding: 24px 14px 40px;
+    padding: 22px 12px 40px;
   }
 
-  .chartCard {
-    height: 390px;
-    padding: 18px 6px 8px;
+  .title {
+    font-size: 30px;
   }
 
   .prices {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .priceItem {
+    padding: 12px 8px;
+    font-size: 14px;
+  }
+
+  .chartCard {
+    height: 340px;
+    padding: 14px 4px 8px;
+  }
+
+  .smallCharts {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .smallChartCard {
+    padding: 14px;
   }
 }
 
 .smallCharts {
-  margin-top: 40px;
+
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 20px;

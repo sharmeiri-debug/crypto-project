@@ -100,8 +100,9 @@
   
   @media (max-width: 650px) {
     .page {
-      margin: 24px auto;
-      padding: 22px;
+      width: calc(100% - 24px);
+      margin: 20px auto;
+      padding: 20px 16px;
     }
   
     .controls {
