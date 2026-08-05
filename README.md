@@ -1,32 +1,26 @@
-# React + TypeScript + Vite
+# Crypto Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A cryptocurrency tracking application built with React, TypeScript, Redux Toolkit and Vite.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://sharmeiri-debug.github.io/crypto-project/
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- View top cryptocurrencies
+- Search coins
+- More Info with live prices
+- Live Reports with charts
+- AI recommendation using OpenAI
+- Responsive design
 
-## Expanding the Oxlint configuration
+## Technologies
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+- React
+- TypeScript
+- Redux Toolkit
+- Vite
+- Recharts
+- CoinGecko API
+- OpenAI API
