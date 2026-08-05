@@ -1,0 +1,40 @@
+.hero {
+    height: 450px;
+  
+    background-image: url("../assets/crypto-bg.jpg");
+    background-size: auto 650px;
+    background-position: center 0;
+    background-repeat: no-repeat;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  
+    /* border-radius: 24px 24px 0 0; */
+  }
+  
+  .overlay {
+    width: 100%;
+    height: 100%;
+  
+    background: rgba(0, 0, 0, 0.45);
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+    color: white;
+    text-align: center;
+  }
+  
+  .overlay h1 {
+    margin-bottom: 20px;
+    font-size: 64px;
+  }
+  
+  .overlay p {
+    max-width: 700px;
+    font-size: 22px;
+  }

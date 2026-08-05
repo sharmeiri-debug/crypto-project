@@ -1,0 +1,115 @@
+.page {
+    width: min(900px, calc(100% - 32px));
+    margin: 40px auto;
+    padding: 32px;
+  
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-large);
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .title {
+    margin-bottom: 26px;
+  
+    color: var(--color-primary);
+    text-align: center;
+    font-size: clamp(30px, 4vw, 44px);
+  }
+  
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  
+    margin-bottom: 26px;
+  }
+  
+  .select {
+    min-width: 260px;
+    padding: 12px 14px;
+  
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-small);
+  
+    background-color: white;
+    color: var(--color-text);
+  
+    outline: none;
+  }
+  
+  .select:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(245, 181, 46, 0.2);
+  }
+  
+  .button {
+    padding: 12px 20px;
+  
+    border: none;
+    border-radius: var(--radius-small);
+  
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+  
+    font-weight: 800;
+  
+    transition:
+      transform var(--transition-fast),
+      background-color var(--transition-fast);
+  }
+  
+  .button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background-color: var(--color-accent-hover);
+  }
+  
+  .recommendation {
+    margin-top: 24px;
+    padding: 24px;
+  
+    background-color: #f8fafc;
+    border: 1px solid var(--color-border);
+    border-left: 5px solid var(--color-accent);
+    border-radius: var(--radius-medium);
+  
+    line-height: 1.8;
+  }
+  
+  .recommendation h2 {
+    margin-bottom: 12px;
+    color: var(--color-primary);
+  }
+  
+  .recommendation p {
+    margin-bottom: 0;
+    white-space: pre-line;
+  }
+  
+  .emptyMessage {
+    padding: 24px;
+  
+    background-color: #f8fafc;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-medium);
+  
+    color: var(--color-text-muted);
+    text-align: center;
+  }
+  
+  @media (max-width: 650px) {
+    .page {
+      margin: 24px auto;
+      padding: 22px;
+    }
+  
+    .controls {
+      flex-direction: column;
+    }
+  
+    .select,
+    .button {
+      width: 100%;
+    }
+  }

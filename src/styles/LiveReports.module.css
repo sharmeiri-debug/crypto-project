@@ -1,0 +1,115 @@
+.page {
+  min-height: 100vh;
+  padding: 32px 24px 50px;
+}
+
+.title {
+  margin-bottom: 28px;
+
+  color: var(--color-primary);
+  text-align: center;
+  font-size: clamp(30px, 4vw, 46px);
+}
+
+.prices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+
+  width: min(1100px, 100%);
+  margin: 0 auto 26px;
+}
+
+.priceItem {
+  padding: 16px;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-small);
+
+  text-align: center;
+  font-size: 16px;
+
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.priceItem:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-medium);
+}
+
+.priceItem strong {
+  display: block;
+  margin-bottom: 5px;
+
+  color: var(--color-primary);
+  font-size: 18px;
+}
+
+.chartCard {
+  width: min(1200px, 100%);
+  height: 470px;
+  margin: 0 auto;
+  padding: 24px 18px 12px;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-large);
+  box-shadow: var(--shadow-medium);
+}
+
+.emptyMessage {
+  width: min(700px, 100%);
+  margin: 50px auto;
+  padding: 28px;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-small);
+
+  color: var(--color-text-muted);
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .page {
+    padding: 24px 14px 40px;
+  }
+
+  .chartCard {
+    height: 390px;
+    padding: 18px 6px 8px;
+  }
+
+  .prices {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.smallCharts {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  width: min(1200px, 100%);
+  margin: 40px auto 0;
+}
+
+.smallChartCard {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.08);
+}
+
+.smallChartCard h3 {
+  margin-bottom: 15px;
+  text-align: center;
+  color: #1d2740;
+}
